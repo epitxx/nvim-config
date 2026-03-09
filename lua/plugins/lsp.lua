@@ -17,7 +17,11 @@ return {
 		},
 		config = function()
 			local capabilities = require('blink.cmp').get_lsp_capabilities()
-			vim.lsp.enable({"lua_ls", "pyright"}, {
+			vim.lsp.enable({
+				"lua_ls", 
+				"pyright", 
+				"rust_analyzer",
+			}, {
 				capabilities = capabilities
 			})
 

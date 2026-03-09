@@ -6,6 +6,9 @@ vim.opt.shiftwidth = 4
 vim.opt.colorcolumn = "80"
 vim.opt.winborder = "rounded"
 vim.opt.clipboard = "unnamedplus"
+vim.opt.scrolloff = 8
+vim.opt.wrap = false
+vim.opt.langmap = "ФИСВУАПРШОЛДЬТЩЗЙКЫЕГМЦЧНЯЖ;ABCDEFGHIJKLMNOPQRSTUVWXYZ:,фисвуапршолдьтщзйкыегмцчня;abcdefghijklmnopqrstuvwxyz"
 
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
@@ -21,3 +24,5 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 
 require("config.lazy")
 require("config.lualine")
+
+vim.api.nvim_set_hl(0, "Normal", { bg = "NONE"})
